@@ -84,7 +84,7 @@ app.get('/', (req, res) => {
         <div class="space-y-6 text-slate-600 leading-relaxed text-base sm:text-lg relative">
           <div class="p-4 sm:p-5 bg-amber-50 border-l-4 border-amber-500 rounded-r-xl">
             <h2 class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-1">Foundational Conviction</h2>
-            <p class="text-amber-900 font-semibold text-lg">One of God's Zealots, guided by faith and purpose.</p>
+            <p class="text-amber-900 font-semibold text-lg">One of God's Zealots, guided by faith and intuition.</p>
           </div>
 
           <p>
@@ -125,21 +125,24 @@ app.get('/', (req, res) => {
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">12</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">13</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">14</span>
+            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">16</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">17</span>
+            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">18</span>
+            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">19</span>
+            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">20</span>
+            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">21</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">22</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">23</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">24</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">25</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">26</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">27</span>
-            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">topMill</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">216</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">195</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">41</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">1119</span>
-            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">193</span>
-            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">1193</span>
             <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">111993</span>
+            <span class="inline-flex items-center justify-center min-w-[2.75rem] h-11 px-3 rounded-full bg-sky-50 text-sky-800 font-semibold text-sm border border-sky-200">193</span>
         </div>
       </div>
     </section>
